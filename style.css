@@ -1,0 +1,75 @@
+/* Background */
+body {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+}
+
+/* Main container spacing */
+.container {
+    max-width: 500px;
+}
+
+/* Title */
+h1 {
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Inputs */
+input {
+    border-radius: 10px !important;
+    padding: 12px;
+    border: none;
+}
+
+/* Buttons */
+button {
+    border-radius: 10px !important;
+    padding: 10px 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Button hover effect */
+button:hover {
+    transform: scale(1.05);
+}
+
+/* Result box */
+#result {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 12px;
+    font-size: 20px;
+    background: rgba(255, 255, 255, 0.15);
+}
+
+/* Instructions box */
+#instructions {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+/* Status colors (you can trigger these in JS if you want upgrade) */
+.cool {
+    background-color: #00bcd4;
+}
+
+.warm {
+    background-color: #ffc107;
+    color: black;
+}
+
+.hot {
+    background-color: #ff5722;
+}
+
+.very-hot {
+    background-color: #e53935;
+}
+
+.extreme {
+    background-color: #8e0000;
+}

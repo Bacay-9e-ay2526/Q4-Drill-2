@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Q4 Drill 2</title>
+    
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+     <link rel="stylesheet" href="style.css">
+</head>
+<body class="container text-center mt-5">
+
+    <h1>🌡️ Heat Index Checker</h1>
+
+    <button class="btn btn-info mb-3" onclick="toggleInstructions()">Show Instructions</button>
+
+    <p id="instructions" style="display:none;">
+        Enter temperature (°C) and humidity (%), then click Check to see the heat index status.
+    </p>
+
+    <div class="mb-3">
+        <input type="number" id="temp" class="form-control" placeholder="Enter Temperature (°C)">
+    </div>
+
+    <div class="mb-3">
+        <input type="number" id="humidity" class="form-control" placeholder="Enter Humidity (%)">
+    </div>
+
+    <button class="btn btn-primary" onclick="checkHeatIndex()">Check</button>
+
+    <h2 class="mt-4" id="result"></h2>
+
+    <p class="mt-4">
+        Source:
+        <a href="https://www.weather.gov/" target="_blank">NOAA Heat Index Chart</a>
+    </p>
+
+    <script src="main.js"></script>
+</body>
+</html>
